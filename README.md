@@ -36,10 +36,10 @@ python3 main.py
 git clone https://github.com/0d1n-oss/HoneyFTP.git && cd HoneyFTP
 
 # Construir imagen
-docker build -t HoneyFTP .
+docker build -t honeyftp .
 
 # Iniciar honeypot
-docker run -d -p 21:21 HoneyFTP
+docker run -d -p 21:21 honeyftp
 ```
 
 ### El programa guarda logs de las actividades de el servidor ftp, pudiendo tener los datos de el comportamiento de el honeypot.
